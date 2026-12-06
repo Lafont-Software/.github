@@ -1,6 +1,4 @@
-# Lafont Software Engineering
-
-**Engineering scalable and reliable systems**
+![Lafont Software Engineering](lafont-banner.png)
 
 Boutique software engineering consultancy focused on backend systems, payment platforms, and mission-critical integrations.
 
